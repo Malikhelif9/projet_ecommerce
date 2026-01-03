@@ -1,9 +1,8 @@
-<<<<<<< HEAD
-# projet_ecommerce
-=======
-# Projet E-Commerce (PHP Vanilla)
 
-Ce projet est un mini-site e-commerce réalisé en PHP pur (sans framework) avec une base de données MySQL. Il respecte le cahier des charges du TP : pages produits, détail produit, panier, authentification, passage de commande et un bonus possible (historique commandes).
+
+# Projet E-Commerce
+
+Ce projet est un mini-site e-commerce réalisé en PHP pur par malik khelif avec une BDD SQL. 
 
 ---
 
@@ -19,11 +18,6 @@ Ce projet est un mini-site e-commerce réalisé en PHP pur (sans framework) avec
 - `fixtures.sql` : données d'exemple / jeu de test.
 - `backup_ecommerce_mvc.sql` : dump de sauvegarde (optionnel).
 
----
-
-# Projet E-Commerce (PHP Vanilla)
-
-Ce projet est un mini-site e-commerce réalisé en PHP pur (sans framework) avec une base de données MySQL. Il respecte le cahier des charges du TP : pages produits, détail produit, panier, authentification, passage de commande et un bonus possible (historique commandes).
 
 ---
 
@@ -107,7 +101,3 @@ C:\xampp\mysql\bin\mysqldump.exe -u root ecommerce_mvc > "C:\xampp\htdocs\ecomme
 ```
 
 ---
-
-Si tu veux que j'organise davantage (ex : déplacer les vues publiques dans `public/views`, ajouter tests unitaires simples, ou convertir certaines actions vers AJAX), dis‑le et je m'en occupe.
-
-Bonne chance pour la remise du TP !
