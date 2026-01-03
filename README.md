@@ -2,7 +2,7 @@
 
 # Projet E-Commerce
 
-Ce projet est un mini-site e-commerce réalisé en PHP pur par malik khelif avec une BDD SQL. 
+Ce projet est un mini-site e-commerce réalisé en PHP pur par Malik Khelif avec une Base de Données en SQL. 
 
 ---
 
